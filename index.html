@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>文學藏 Literature Archive</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <h1>文學藏</h1>
+            <p>LITERATURE ARCHIVE</p>
+        </div>
+
+        <nav>
+            <a href="index.html">首頁</a>
+            <a href="#collection">作品資料庫</a>
+            <a href="#authors">作者介紹</a>
+            <a href="#categories">朝代分類</a>
+            <a href="#about">關於本站</a>
+        </nav>
+    </div>
+</header>
+
+
+    <main>
+        <section class="hero">
+            <h2>讓古典文學，遇見數位時代</h2>
+
+            <p>
+                探索詩詞、作者與歷史文化的數位典藏世界。
+            </p>
+
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="搜尋作品名稱或作者..."
+    >
+    <button id="searchButton">搜尋</button>
+    <button id="clearButton">清除搜尋</button>
+</div>
+
+        </section>
+
+<section class="authors" id="authors">
+    <div class="section-heading">
+        <p>AUTHOR COLLECTION</p>
+        <h2>作家介紹</h2>
+        <span>認識古典文學的重要創作者</span>
+    </div>
+
+
+<div class="filter-container">
+    <div class="filter-box">
+        <select id="dynastyFilter">
+    <option value="">全部朝代</option>
+    <option value="唐代">唐代</option>
+    <option value="宋代">宋代</option>
+</select>
+</div>
+<div class="filter-box">
+    <select id="authorFilter">
+        <option value="">全部作者</option>
+        <option value="李白">李白</option>
+        <option value="杜甫">杜甫</option>
+        <option value="李清照">李清照</option>
+    </select>
+</div>
+<div class="filter-box">
+    <select id="categoryFilter">
+        <option value="">全部類型</option>
+        <option value="詩">詩</option>
+        <option value="詞">詞</option>
+    </select>
+</div>
+<div class="filter-box">
+    <select id="sortFilter">
+        <option value="">預設排序</option>
+        <option value="title">依作品名稱</option>
+        <option value="author">依作者</option>
+        <option value="dynasty">依朝代</option>
+    </select>
+</div>
+</div>
+<p id="resultCount">目前共有 0 筆作品</p>
+<div id="poemDetail" class="poem-detail">
+    <p>點擊作品卡片，查看作品詳細介紹。</p>
+</div>
+<div id="searchResults"></div>
+
+
+    <div class="author-list">
+        <article class="author-card">
+            <h3>李清照</h3>
+            <p>宋代女詞人，以婉約詞風著稱。</p>
+        </article>
+
+<article class="author-card">
+    <h3>李白</h3>
+    <p>唐代詩人，詩風豪放飄逸，後世常稱詩仙。</p>
+</article>
+
+<article class="author-card">
+    <h3>杜甫</h3>
+    <p>唐代詩人，作品關懷社會與民生，後世尊稱詩聖。</p>
+</article>
+
+    </div>
+
+
+</section>
+
+<section class="categories" id="categories">
+
+    <div class="section-heading">
+        <p>COLLECTION CATEGORIES</p>
+        <h2>朝代分類</h2>
+        <span>依照歷史時代探索古典文學</span>
+    </div>
+
+    <div class="category-list">
+        <article class="category-card">
+            <h3>唐代</h3>
+            <p>唐詩經典作品</p>
+        </article>
+
+        <article class="category-card">
+            <h3>宋代</h3>
+            <p>宋詞與文學作品</p>
+        </article>
+    </div>
+
+</section>
+
+
+
+<section class="collection" id="collection">
+
+    <div class="section-heading">
+        <p>FEATURED COLLECTION</p>
+        <h2>精選文學作品</h2>
+        <span>探索不同朝代的經典詩詞</span>
+    </div>
+
+    <div class="book-list">
+
+        <article class="book-card" data-title="${poem.title}">
+            <p class="book-dynasty">宋代・詞</p>
+            <h3>聲聲慢</h3>
+            <p class="book-author">李清照</p>
+            <p class="book-content">
+                尋尋覓覓，冷冷清清，淒淒慘慘戚戚。
+            </p>
+        </article>
+
+        <article class="book-card">
+            <p class="book-dynasty">唐代・詩</p>
+            <h3>春望</h3>
+            <p class="book-author">杜甫</p>
+            <p class="book-content">
+                國破山河在，城春草木深。
+            </p>
+        </article>
+
+        <article class="book-card">
+            <p class="book-dynasty">唐代・詩</p>
+            <h3>靜夜思</h3>
+            <p class="book-author">李白</p>
+            <p class="book-content">
+                床前明月光，疑是地上霜。
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <footer id="about">
+        <p>Literature Archive © 2026</p>
+    </footer>
+    <script src="poems.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
